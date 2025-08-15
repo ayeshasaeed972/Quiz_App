@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz</h1>
+    <form action="/" method="post">
+        {% for q in quiz %}
+            {% set outer_loop = loop %}
+            <p><strong>{{ q.question }}</strong></p>
+            {% for option in q.options %}
+                <label>
+                    <input type="radio" name="q{{ outer_loop.index0 }}" value="{{ option }}" required>
+                    {{ option }}
+                </label><br>
+            {% endfor %}
+            <br>
+        {% endfor %}
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

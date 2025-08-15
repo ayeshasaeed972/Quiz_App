@@ -1,0 +1,13 @@
+Assistant checkpoint: Fix quiz to show results after submission
+
+Assistant generated file changes:
+- main.py: Fix quiz submission to show results page
+
+---
+
+User prompt:
+
+whats the issue now
+
+Replit-Commit-Author: Assistant
+Replit-Commit-Session-Id: 23141d73-0fb6-4929-80a0-d9f310f30202
